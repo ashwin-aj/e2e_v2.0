@@ -52,10 +52,10 @@ export function Sidebar() {
                 transition={{ duration: 0.2 }}
                 className="flex items-center space-x-2"
               >
-                <div className="h-8 w-8 rounded-lg bg-gradient-to-r from-purple-600 to-blue-600 flex items-center justify-center">
+                <div className="h-8 w-8 rounded-lg bg-gradient-to-r from-red-600 to-red-500 flex items-center justify-center">
                   <Activity className="h-4 w-4 text-white" />
                 </div>
-                <span className="font-semibold text-lg bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+                <span className="font-semibold text-lg bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
                   Orkestra
                 </span>
               </motion.div>
@@ -90,7 +90,7 @@ export function Sidebar() {
                   className={cn(
                     'flex items-center space-x-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-all duration-200',
                     isActive
-                      ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white shadow-lg'
+                      ? 'bg-gradient-to-r from-red-600 to-red-500 text-white shadow-lg'
                       : 'text-muted-foreground hover:bg-accent hover:text-accent-foreground'
                   )}
                 >

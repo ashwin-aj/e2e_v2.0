@@ -135,7 +135,7 @@ export default function ReportsPage() {
         className="flex items-center justify-between"
       >
         <div>
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
             Reports & Analytics
           </h1>
           <p className="text-muted-foreground mt-2">
@@ -471,7 +471,7 @@ export default function ReportsPage() {
                             initial={{ width: 0 }}
                             animate={{ width: `${item.percentage}%` }}
                             transition={{ delay: 0.5 + index * 0.1, duration: 0.8 }}
-                            className="bg-gradient-to-r from-purple-600 to-blue-600 h-2 rounded-full"
+                            className="bg-gradient-to-r from-red-600 to-red-500 h-2 rounded-full"
                           />
                         </div>
                       </div>

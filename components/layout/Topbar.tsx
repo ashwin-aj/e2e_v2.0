@@ -25,7 +25,7 @@ export function Topbar() {
             <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
             <Input
               placeholder="Search flows, executions, apps..."
-              className="pl-9 pr-4 bg-background/50 transition-all duration-200 focus:bg-background border-border hover:border-purple-300 focus:border-purple-400"
+              className="pl-9 pr-4 bg-background/50 transition-all duration-200 focus:bg-background border-border hover:border-red-300 focus:border-red-400"
             />
           </div>
         </div>
@@ -49,7 +49,7 @@ export function Topbar() {
               <Button variant="ghost" className="relative h-8 w-8 rounded-full">
                 <Avatar className="h-8 w-8">
                   <AvatarImage src="/avatar.jpg" alt="User" />
-                  <AvatarFallback className="bg-gradient-to-r from-purple-600 to-blue-600 text-white">
+                  <AvatarFallback className="bg-gradient-to-r from-red-600 to-red-500 text-white">
                     <User className="h-4 w-4" />
                   </AvatarFallback>
                 </Avatar>

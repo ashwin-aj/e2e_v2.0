@@ -107,7 +107,7 @@ export function TestCaseTable({ testCases, loading }: TestCaseTableProps) {
         <Button variant="outline" size="icon">
           <Filter className="h-4 w-4" />
         </Button>
-        <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700">
+        <Button className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600">
           Configure Testcase
         </Button>
       </motion.div>

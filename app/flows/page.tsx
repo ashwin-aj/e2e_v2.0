@@ -193,7 +193,7 @@ export default function FlowsPage() {
         className="flex items-center justify-between"
       >
         <div>
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
             Flows & Test Cases
           </h1>
           <p className="text-muted-foreground mt-2">
@@ -207,7 +207,7 @@ export default function FlowsPage() {
           </Button>
           <Button 
             onClick={() => setIsEditing(true)}
-            className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700"
+            className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
           >
             <Plus className="mr-2 h-4 w-4" />
             New Flow
@@ -373,7 +373,7 @@ export default function FlowsPage() {
                         </Button>
                         <Button 
                           size="sm" 
-                          className="flex-1 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700"
+                          className="flex-1 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
                           onClick={() => executeFlowMutation.mutate(flow.id)}
                         >
                           <Play className="mr-1 h-3 w-3" />
@@ -397,7 +397,7 @@ export default function FlowsPage() {
                   {!searchQuery && (
                     <Button 
                       onClick={() => setIsEditing(true)}
-                      className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700"
+                      className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
                     >
                       <Plus className="mr-2 h-4 w-4" />
                       Create Your First Flow

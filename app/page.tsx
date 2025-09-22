@@ -149,7 +149,7 @@ export default function DashboardPage() {
         className="flex items-center justify-between"
       >
         <div>
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
             Dashboard
           </h1>
           <p className="text-muted-foreground mt-2">
@@ -162,7 +162,7 @@ export default function DashboardPage() {
             System Healthy
           </Badge>
           <Button asChild>
-            <Link href="/flows" className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700">
+            <Link href="/flows" className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600">
               <Play className="mr-2 h-4 w-4" />
               Run Flow
             </Link>
