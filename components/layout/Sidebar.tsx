@@ -55,7 +55,7 @@ export function Sidebar() {
                 <div className="h-8 w-8 rounded-lg bg-gradient-to-r from-red-600 to-red-500 flex items-center justify-center">
                   <Activity className="h-4 w-4 text-white" />
                 </div>
-                <span className="font-semibold text-lg bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
+                <span className="font-semibold text-lg bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent dark:text-white">
                   Orkestra
                 </span>
               </motion.div>

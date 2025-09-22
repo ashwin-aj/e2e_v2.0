@@ -153,7 +153,7 @@ export default function ApplicationsPage() {
   const applications = applicationsData?.data || [];
   const filteredApplications = applications.filter(app =>
     app.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-    app.description.toLowerCase().includes(searchQuery.toLowerCase())
+    (app.description?.toLowerCase().includes(searchQuery.toLowerCase()) ?? false)
   );
 
   if (isLoading) {
@@ -179,7 +179,7 @@ export default function ApplicationsPage() {
         className="flex items-center justify-between"
       >
         <div>
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
+          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent dark:text-white">
             Applications
           </h1>
           <p className="text-muted-foreground mt-2">
@@ -317,7 +317,7 @@ export default function ApplicationsPage() {
                     <Button variant="outline" size="sm" className="flex-1" onClick={() => toast.info('Configuration panel opened')}>
                       Configure
                     </Button>
-                    <Button size="sm" className="flex-1 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600" onClick={() => toast.success('Connection test successful!')}>
+                    <Button size="sm" className="flex-1 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white" onClick={() => toast.success('Connection test successful!')}>
                       Test Connection
                     </Button>
                   </div>

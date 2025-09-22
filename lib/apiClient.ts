@@ -18,7 +18,7 @@ interface FlowExecution {
 interface Application {
   id: string;
   name: string;
-  description: string;
+  description?: string;
   status: 'healthy' | 'warning' | 'error';
   gitlabProjectId: string;
   personalAccessToken?: string;

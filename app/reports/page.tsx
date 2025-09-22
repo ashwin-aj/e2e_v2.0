@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
+import { DateRange } from 'react-day-picker';
 import { useQuery } from '@tanstack/react-query';
 import {
   BarChart3,
@@ -85,10 +86,16 @@ const mockReportData = {
 };
 
 export default function ReportsPage() {
-  const [dateRange, setDateRange] = useState({
+  const [dateRange, setDateRange] = useState<DateRange>({
     from: addDays(new Date(), -30),
     to: new Date(),
   });
+
+  const handleDateRangeChange = (value: DateRange | undefined) => {
+    if (value) {
+      setDateRange(value);
+    }
+  };
   const [selectedFlow, setSelectedFlow] = useState<string>('all');
   const [selectedStatus, setSelectedStatus] = useState<string>('all');
 
@@ -135,7 +142,7 @@ export default function ReportsPage() {
         className="flex items-center justify-between"
       >
         <div>
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
+          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent dark:text-white">
             Reports & Analytics
           </h1>
           <p className="text-muted-foreground mt-2">
@@ -175,7 +182,7 @@ export default function ReportsPage() {
           <Calendar className="h-4 w-4 text-muted-foreground" />
           <DatePickerWithRange
             date={dateRange}
-            onDateChange={setDateRange}
+            onDateChange={handleDateRangeChange}
           />
         </div>
         <Select value={selectedFlow} onValueChange={setSelectedFlow}>
@@ -282,6 +289,13 @@ export default function ReportsPage() {
                             backgroundColor: 'hsl(var(--card))',
                             border: '1px solid hsl(var(--border))',
                             borderRadius: '8px',
+                            color: 'hsl(var(--foreground))'
+                          }}
+                          itemStyle={{
+                            color: 'hsl(var(--foreground))'
+                          }}
+                          labelStyle={{
+                            color: 'hsl(var(--foreground))'
                           }}
                         />
                         <Bar dataKey="successful" stackId="a" fill="#10B981" name="Successful" />
@@ -424,6 +438,13 @@ export default function ReportsPage() {
                             backgroundColor: 'hsl(var(--card))',
                             border: '1px solid hsl(var(--border))',
                             borderRadius: '8px',
+                            color: 'hsl(var(--foreground))'
+                          }}
+                          itemStyle={{
+                            color: 'hsl(var(--foreground))'
+                          }}
+                          labelStyle={{
+                            color: 'hsl(var(--foreground))'
                           }}
                         />
                       </RechartsPieChart>
@@ -436,7 +457,7 @@ export default function ReportsPage() {
                           className="w-3 h-3 rounded-full" 
                           style={{ backgroundColor: item.color }}
                         />
-                        <span className="text-sm text-muted-foreground">{item.name}</span>
+                        <span className="text-sm font-medium dark:text-white">{item.name}</span>
                       </div>
                     ))}
                   </div>

@@ -207,7 +207,7 @@ export default function FlowsPage() {
           </Button>
           <Button 
             onClick={() => setIsEditing(true)}
-            className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
+            className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white"
           >
             <Plus className="mr-2 h-4 w-4" />
             New Flow
@@ -373,7 +373,7 @@ export default function FlowsPage() {
                         </Button>
                         <Button 
                           size="sm" 
-                          className="flex-1 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
+                          className="flex-1 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white"
                           onClick={() => executeFlowMutation.mutate(flow.id)}
                         >
                           <Play className="mr-1 h-3 w-3" />
@@ -397,7 +397,7 @@ export default function FlowsPage() {
                   {!searchQuery && (
                     <Button 
                       onClick={() => setIsEditing(true)}
-                      className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
+                      className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white"
                     >
                       <Plus className="mr-2 h-4 w-4" />
                       Create Your First Flow

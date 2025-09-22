@@ -149,7 +149,7 @@ export default function DashboardPage() {
         className="flex items-center justify-between"
       >
         <div>
-          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent">
+          <h1 className="text-3xl font-bold bg-gradient-to-r from-red-600 to-red-500 bg-clip-text text-transparent dark:text-white">
             Dashboard
           </h1>
           <p className="text-muted-foreground mt-2">
@@ -162,7 +162,7 @@ export default function DashboardPage() {
             System Healthy
           </Badge>
           <Button asChild>
-            <Link href="/flows" className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600">
+            <Link href="/flows" className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white">
               <Play className="mr-2 h-4 w-4" />
               Run Flow
             </Link>
@@ -285,6 +285,13 @@ export default function DashboardPage() {
                         backgroundColor: 'hsl(var(--card))',
                         border: '1px solid hsl(var(--border))',
                         borderRadius: '8px',
+                        color: 'hsl(var(--foreground))'
+                      }}
+                      itemStyle={{
+                        color: 'hsl(var(--foreground))'
+                      }}
+                      labelStyle={{
+                        color: 'hsl(var(--foreground))'
                       }}
                     />
                   </PieChart>
@@ -297,7 +304,7 @@ export default function DashboardPage() {
                       className="w-3 h-3 rounded-full" 
                       style={{ backgroundColor: item.color }}
                     />
-                    <span className="text-sm text-muted-foreground">{item.name}</span>
+                    <span className="text-sm font-medium dark:text-white">{item.name}</span>
                   </div>
                 ))}
               </div>

@@ -317,7 +317,7 @@ export function FlowEditor({ flow, onSave, onCancel }: FlowEditorProps) {
                 <Save className="mr-2 h-4 w-4" />
                 Save
               </Button>
-              <Button className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600">
+              <Button className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white">
                 <Play className="mr-2 h-4 w-4" />
                 Run Flow
               </Button>

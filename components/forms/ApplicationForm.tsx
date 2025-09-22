@@ -86,7 +86,7 @@ export function ApplicationForm({ application, onSubmit, trigger }: ApplicationF
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
         {trigger || (
-          <Button className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600">
+          <Button className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white">
             <Plus className="mr-2 h-4 w-4" />
             Add Application
           </Button>
@@ -241,7 +241,7 @@ export function ApplicationForm({ application, onSubmit, trigger }: ApplicationF
               <Button
                 type="submit"
                 disabled={loading}
-                className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600"
+                className="bg-gradient-to-r from-red-600 to-red-500 hover:from-red-700 hover:to-red-600 text-white dark:text-white"
               >
                 {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
                 {application ? 'Update Application' : 'Add Application'}
